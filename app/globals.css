@@ -1,0 +1,199 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Vivid accent system */
+  --color-cobalt: var(--cobalt);
+  --color-coral: var(--coral);
+  --color-violet: var(--violet);
+  --color-lime: var(--lime);
+  --color-amber: var(--amber);
+  --color-cobalt-tint: var(--cobalt-tint);
+  --color-coral-tint: var(--coral-tint);
+  --color-violet-tint: var(--violet-tint);
+  --color-lime-tint: var(--lime-tint);
+  --color-amber-tint: var(--amber-tint);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+/*
+  Aesthetic: "colorful editorial index." A warm paper canvas with confident
+  ink type, expressive Space Grotesk display, and a five-color accent system
+  (cobalt / coral / violet / lime / amber) used as colored keywords, index
+  numbers, section rules, and chips. Minimalist but far from monochrome.
+  Signature: interactive project index with a floating hover preview.
+*/
+:root {
+  color-scheme: light;
+  --background: oklch(0.988 0.006 95);
+  --foreground: oklch(0.21 0.02 285);
+  --card: oklch(0.995 0.004 95);
+  --card-foreground: oklch(0.21 0.02 285);
+  --popover: oklch(0.995 0.004 95);
+  --popover-foreground: oklch(0.21 0.02 285);
+  --primary: oklch(0.24 0.02 285);
+  --primary-foreground: oklch(0.99 0.004 95);
+  --secondary: oklch(0.955 0.008 95);
+  --secondary-foreground: oklch(0.28 0.02 285);
+  --muted: oklch(0.955 0.008 95);
+  --muted-foreground: oklch(0.55 0.015 285);
+  --accent: oklch(0.52 0.19 255);
+  --accent-foreground: oklch(0.99 0.004 95);
+  --destructive: oklch(0.58 0.22 27);
+  --border: oklch(0.9 0.008 95);
+  --input: oklch(0.9 0.008 95);
+  --ring: oklch(0.52 0.19 255);
+  --radius: 0.7rem;
+
+  --cobalt: oklch(0.52 0.2 255);
+  --coral: oklch(0.6 0.21 28);
+  --violet: oklch(0.52 0.25 300);
+  --lime: oklch(0.56 0.15 150);
+  --amber: oklch(0.62 0.15 68);
+
+  --cobalt-tint: oklch(0.93 0.05 255);
+  --coral-tint: oklch(0.93 0.055 28);
+  --violet-tint: oklch(0.93 0.06 300);
+  --lime-tint: oklch(0.93 0.07 150);
+  --amber-tint: oklch(0.94 0.08 75);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.19 0.012 285);
+  --foreground: oklch(0.95 0.006 285);
+  --card: oklch(0.23 0.014 285);
+  --card-foreground: oklch(0.95 0.006 285);
+  --popover: oklch(0.23 0.014 285);
+  --popover-foreground: oklch(0.95 0.006 285);
+  --primary: oklch(0.95 0.006 285);
+  --primary-foreground: oklch(0.19 0.012 285);
+  --secondary: oklch(0.27 0.014 285);
+  --secondary-foreground: oklch(0.95 0.006 285);
+  --muted: oklch(0.27 0.014 285);
+  --muted-foreground: oklch(0.68 0.012 285);
+  --accent: oklch(0.66 0.17 258);
+  --accent-foreground: oklch(0.19 0.012 285);
+  --destructive: oklch(0.62 0.21 25);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.66 0.17 258);
+
+  --cobalt: oklch(0.72 0.16 258);
+  --coral: oklch(0.74 0.17 30);
+  --violet: oklch(0.74 0.18 300);
+  --lime: oklch(0.78 0.16 150);
+  --amber: oklch(0.82 0.15 78);
+
+  --cobalt-tint: oklch(0.42 0.09 258 / 40%);
+  --coral-tint: oklch(0.44 0.1 30 / 40%);
+  --violet-tint: oklch(0.44 0.1 300 / 40%);
+  --lime-tint: oklch(0.44 0.09 150 / 40%);
+  --amber-tint: oklch(0.5 0.1 78 / 38%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: color-mix(in oklch, var(--cobalt) 22%, transparent);
+    color: var(--foreground);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Colored keyword token */
+  .tok {
+    font-weight: 500;
+    color: var(--tok-color, inherit);
+  }
+
+  /* Small solid-tint chip */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.12em 0.55em;
+    border-radius: 999px;
+    font-weight: 500;
+    background: var(--chip-bg, var(--secondary));
+    color: var(--chip-fg, var(--secondary-foreground));
+    white-space: nowrap;
+  }
+
+  /* Scroll-reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: opacity, transform;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .grain {
+    background-image: radial-gradient(
+      var(--dot, oklch(0.7 0.01 285 / 0.5)) 0.5px,
+      transparent 0.5px
+    );
+    background-size: 22px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
