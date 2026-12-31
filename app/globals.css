@@ -197,3 +197,269 @@
     transition: none;
   }
 }
+
+
+/* Modern editorial refresh: keeps the existing content model intact while
+   giving the static export a calmer canvas, clearer hierarchy, and touch-friendly
+   interaction states. */
+:root {
+  --page-gutter: clamp(1rem, 4vw, 2.5rem);
+  --section-gap: clamp(5rem, 12vw, 9rem);
+  --shadow-soft: 0 20px 60px -34px oklch(0.22 0.04 285 / 0.34);
+  --shadow-lift: 0 24px 70px -34px oklch(0.22 0.04 285 / 0.42);
+}
+
+body {
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 10% 0%, color-mix(in oklch, var(--cobalt-tint) 72%, transparent), transparent 28rem),
+    radial-gradient(circle at 92% 8%, color-mix(in oklch, var(--coral-tint) 48%, transparent), transparent 24rem),
+    var(--background);
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: '';
+  opacity: 0.32;
+  background-image: linear-gradient(to right, color-mix(in oklch, var(--border) 58%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklch, var(--border) 42%, transparent) 1px, transparent 1px);
+  background-size: 5rem 5rem;
+  mask-image: linear-gradient(to bottom, black, transparent 42rem);
+}
+
+header {
+  border-bottom-color: color-mix(in oklch, var(--border) 74%, transparent);
+  background: color-mix(in oklch, var(--background) 78%, transparent);
+}
+
+header > div {
+  min-height: 4rem;
+  padding-inline: var(--page-gutter);
+}
+
+header nav {
+  scrollbar-width: none;
+}
+
+header nav::-webkit-scrollbar {
+  display: none;
+}
+
+header nav a {
+  white-space: nowrap;
+}
+
+main {
+  padding-inline: var(--page-gutter);
+}
+
+main > section:not(#top) {
+  position: relative;
+  margin-top: var(--section-gap);
+}
+
+#top {
+  min-height: min(46rem, calc(100svh - 4rem));
+  padding-top: clamp(4rem, 12vw, 8rem);
+}
+
+#top::after {
+  position: absolute;
+  top: clamp(2.5rem, 8vw, 6rem);
+  right: 0;
+  width: clamp(6rem, 16vw, 12rem);
+  height: clamp(6rem, 16vw, 12rem);
+  border: 1px solid color-mix(in oklch, var(--cobalt) 28%, transparent);
+  border-radius: 999px;
+  content: '';
+  opacity: 0.8;
+  box-shadow: inset 0 0 0 1rem color-mix(in oklch, var(--cobalt-tint) 32%, transparent);
+}
+
+#top h1 {
+  max-width: 14ch;
+  font-weight: 560;
+  letter-spacing: -0.045em;
+}
+
+#top p {
+  max-width: 42rem;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+#top a[href='#contact'],
+#contact a[href^='mailto:'] {
+  box-shadow: 0 12px 26px -16px var(--cobalt);
+}
+
+#top a[href='#contact']:hover,
+#contact a[href^='mailto:']:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 34px -16px var(--cobalt);
+}
+
+#work > div:first-child,
+#writing > div:first-child,
+#ethos > h2 {
+  position: relative;
+}
+
+#work > div:first-child::after,
+#writing > div:first-child::after,
+#ethos > h2::after {
+  display: inline-block;
+  width: 3rem;
+  height: 0.2rem;
+  margin-left: 0.75rem;
+  border-radius: 99px;
+  vertical-align: middle;
+  content: '';
+  background: linear-gradient(90deg, var(--cobalt), var(--coral));
+}
+
+#work li > a {
+  position: relative;
+  margin-inline: -0.75rem;
+  padding-inline: 0.75rem;
+  border-radius: 1rem;
+  isolation: isolate;
+}
+
+#work li > a::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  content: '';
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+#work li > a:hover::before,
+#work li > a:focus-visible::before {
+  border-color: color-mix(in oklch, var(--cobalt) 20%, var(--border));
+  background: color-mix(in oklch, var(--cobalt-tint) 34%, transparent);
+}
+
+#work li > a:hover {
+  transform: translateX(0.25rem);
+}
+
+#work li > a:focus-visible,
+#writing a:focus-visible,
+#contact a:focus-visible,
+header a:focus-visible,
+button:focus-visible {
+  outline: 3px solid color-mix(in oklch, var(--cobalt) 46%, transparent);
+  outline-offset: 4px;
+}
+
+#writing li > div {
+  margin-block: 0.5rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid color-mix(in oklch, var(--border) 74%, transparent);
+  border-radius: 1rem;
+  background: color-mix(in oklch, var(--card) 84%, transparent);
+  box-shadow: var(--shadow-soft);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+#writing li > div:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in oklch, var(--violet) 34%, var(--border));
+  box-shadow: var(--shadow-lift);
+}
+
+#writing > div:last-child {
+  padding: 1.5rem;
+  border: 1px solid color-mix(in oklch, var(--border) 72%, transparent);
+  border-radius: 1.25rem;
+  background: color-mix(in oklch, var(--card) 76%, transparent);
+}
+
+#writing > div:last-child li {
+  padding-block: 0.7rem;
+  border-bottom: 1px dashed color-mix(in oklch, var(--border) 84%, transparent);
+}
+
+#writing > div:last-child li:last-child {
+  border-bottom: 0;
+}
+
+#ethos > div {
+  box-shadow: var(--shadow-soft);
+}
+
+#ethos > div > div {
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+#ethos > div > div:hover {
+  transform: translateY(-4px);
+  background: color-mix(in oklch, var(--card) 86%, var(--cobalt-tint));
+}
+
+#contact {
+  border-color: color-mix(in oklch, var(--cobalt) 18%, var(--border));
+  background:
+    radial-gradient(circle at 100% 0%, color-mix(in oklch, var(--coral-tint) 54%, transparent), transparent 24rem),
+    color-mix(in oklch, var(--card) 88%, transparent);
+  box-shadow: var(--shadow-lift);
+}
+
+footer {
+  padding-inline: var(--page-gutter);
+}
+
+footer > div {
+  border-top-color: color-mix(in oklch, var(--border) 74%, transparent);
+}
+
+@media (max-width: 767px) {
+  header > div {
+    gap: 0.65rem;
+  }
+
+  header nav {
+    max-width: 47vw;
+  }
+
+  #top {
+    min-height: auto;
+    padding-top: 4.5rem;
+    padding-bottom: 3rem;
+  }
+
+  #top::after {
+    top: 2.5rem;
+    right: 0.5rem;
+    opacity: 0.52;
+  }
+
+  #top h1 {
+    max-width: 11ch;
+    font-size: clamp(2.5rem, 14vw, 4.5rem);
+  }
+
+  #work li > a {
+    margin-inline: -0.4rem;
+    padding-inline: 0.4rem;
+  }
+
+  #contact {
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #work li > a,
+  #writing li > div,
+  #ethos > div > div {
+    transition: none;
+  }
+}
+
