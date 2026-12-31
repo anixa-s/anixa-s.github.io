@@ -42,7 +42,7 @@ export function TopBar() {
           Anika Singh
         </a>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="flex max-w-[47vw] items-center gap-1 overflow-x-auto md:max-w-none md:overflow-visible">
           {nav.map((item) => {
             const id = item.href.replace('#', '')
             const isActive = active === id
@@ -75,3 +75,4 @@ export function TopBar() {
     </header>
   )
 }
+
