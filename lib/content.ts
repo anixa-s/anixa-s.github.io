@@ -24,12 +24,49 @@ export const nav = [
 ] as const
 
 export const experience = [
-  { organization: 'MIT CSAIL', role: 'AI/ML Researcher', period: 'current' },
-  { organization: 'Synthica', role: 'AI/ML Researcher', period: 'current' },
-  { organization: 'Daylily AI', role: 'Full-Stack Developer Intern', period: 'former' },
-  { organization: 'Algoverse', role: 'AI/ML Researcher', period: 'June 2025' },
-  { organization: 'Crackd', role: 'Intern', period: 'June 2025' },
-  { organization: 'Dyne Research', role: 'STEM Researcher', period: 'May 2025' },
+  {
+    organization: 'MIT CSAIL',
+    role: 'AI/ML Researcher',
+    period: 'current',
+    detail: 'Exploring reliable machine learning systems and the questions that make research useful beyond a single benchmark.',
+  },
+  {
+    organization: 'Synthica',
+    role: 'AI/ML Researcher',
+    period: 'current',
+    detail: 'Working on applied AI research with an emphasis on clear experiments, reproducible code, and practical impact.',
+  },
+  {
+    organization: 'Daylily AI',
+    role: 'Full-Stack Developer Intern',
+    period: 'former',
+    detail: 'Built product features across the stack and learned how thoughtful interfaces turn technical work into something people can use.',
+  },
+  {
+    organization: 'Ascendance Foundry',
+    role: 'Forward-Deployed Engineering Fellow',
+    period: 'current',
+    href: 'https://ascendancefoundry.com',
+    detail: 'Learning by shipping: an apprenticeship model that pairs AI-native engineering practice with real client problems and close mentorship.',
+  },
+  {
+    organization: 'HerHacks',
+    role: 'Co-founder & Organizer',
+    period: '2026',
+    href: 'https://herhacks.ca',
+    logo: '/herhacks-logo.png',
+    detail: 'Helped bring a beginner-friendly women and non-binary student hackathon to life in Waterloo, coordinating the people and details behind a 12-hour build day.',
+  },
+  {
+    organization: 'Algoverse',
+    role: 'AI/ML Researcher',
+    period: 'June 2025',
+    href: 'https://aclanthology.org/2025.ijcnlp-srw.25/',
+    detail: 'Developed Selective Forgetting-Aware Optimization (SFAO), a continual-learning method that uses selective gradient projection and per-layer gating to preserve useful knowledge while learning new tasks.',
+    review: 'Paper note: the AACL 2025 work is a clear, systems-minded contribution. Its strongest idea is the balance between stability and plasticity - reducing catastrophic forgetting without freezing the model in place. The experiments make the trade-off legible and keep the method practical for resource-constrained settings.',
+  },
+  { organization: 'Crackd', role: 'Intern', period: 'June 2025', detail: 'Contributed to an early-stage product environment where fast iteration, ownership, and communication mattered as much as the first implementation.' },
+  { organization: 'Dyne Research', role: 'STEM Researcher', period: 'May 2025', detail: 'Started the wildfire-risk research thread that grew into BlazeAI, connecting satellite data, model experimentation, and community resilience.' },
 ]
 
 export const skills = ['Python', 'Machine Learning', 'Data Analysis', 'SQL', 'R', 'HTML/CSS/JS']

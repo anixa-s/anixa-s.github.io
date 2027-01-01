@@ -1,6 +1,7 @@
 # Project guardrails
 
 ## Anti-slop rules
+
 - Do not use purple or blue gradients.
 - Do not use boxy three-column card grids as the primary layout.
 - Do not create drop-shadow walls; use borders, whitespace, and one or two restrained depth cues.

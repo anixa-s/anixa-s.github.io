@@ -1,8 +1,9 @@
 import { ProjectsIndex } from '@/components/projects-index'
 import { SpotifyPlayer } from '@/components/spotify-player'
 import { TopBar } from '@/components/topbar'
+import { ExperienceList } from '@/components/experience-list'
 import type { ReactNode } from 'react'
-import { blazeAI, experience, profile, publication, skills } from '@/lib/content'
+import { blazeAI, profile, publication, skills } from '@/lib/content'
 
 function SectionLabel({ children, id }: { children: ReactNode; id?: string }) {
   return (
@@ -48,6 +49,19 @@ export default function Page() {
                 </div>
               </div>
               <SpotifyPlayer />
+            </div>
+          </section>
+
+          <section className="about-section about-section--early" id="about" aria-labelledby="about-title">
+            <div className="section-heading">
+              <SectionLabel id="about-title">About</SectionLabel>
+              <span className="metadata">social impact / sport</span>
+            </div>
+            <p className="about-copy">{profile.about}</p>
+            <div className="skills-list" aria-label="Core tools">
+              {skills.map((skill) => (
+                <span key={skill}>{skill}</span>
+              ))}
             </div>
           </section>
 
@@ -103,15 +117,7 @@ export default function Page() {
               <SectionLabel id="research-title">Research &amp; experience</SectionLabel>
               <span className="metadata">chronological</span>
             </div>
-            <div className="experience-list">
-              {experience.map((item) => (
-                <div className="experience-row" key={item.organization}>
-                  <span className="experience-row__organization">{item.organization}</span>
-                  <span className="experience-row__role">{item.role}</span>
-                  <span className="experience-row__period">{item.period}</span>
-                </div>
-              ))}
-            </div>
+            <ExperienceList />
             <a
               className="publication-row"
               href={publication.href}
@@ -132,19 +138,6 @@ export default function Page() {
               <span className="metadata">interactive index</span>
             </div>
             <ProjectsIndex />
-          </section>
-
-          <section className="about-section" id="about" aria-labelledby="about-title">
-            <div className="section-heading">
-              <SectionLabel id="about-title">About &amp; skills</SectionLabel>
-              <span className="metadata">social impact / sport</span>
-            </div>
-            <p className="about-copy">{profile.about}</p>
-            <div className="skills-list" aria-label="Core tools">
-              {skills.map((skill) => (
-                <span key={skill}>{skill}</span>
-              ))}
-            </div>
           </section>
 
           <footer className="site-footer">
