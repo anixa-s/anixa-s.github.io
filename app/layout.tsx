@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://anikasingh.dev'),
+  metadataBase: new URL('https://anixa-s.github.io'),
   title: 'Anika Singh — AI/ML Researcher & Builder',
   description:
     'Anika Singh is a Grade 12 IB student, AI/ML researcher at MIT CSAIL and Synthica, and former full-stack developer intern at Daylily AI.',
