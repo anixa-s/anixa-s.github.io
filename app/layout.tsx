@@ -11,15 +11,14 @@ export const metadata: Metadata = {
     'Anika Singh',
     'AI/ML researcher',
     'MIT CSAIL',
-    'Synthica',
-    'BlazeAI',
-    'continual learning',
+    'Algoverse',
+    'Daylily'
   ],
   authors: [{ name: 'Anika Singh' }],
   openGraph: {
     title: 'Anika Singh — AI/ML Researcher & Builder',
     description:
-      'Grade 12 IB student, AI/ML researcher at MIT CSAIL and Synthica, and former full-stack developer intern at Daylily AI.',
+      'Grade 12 IB Student, ML Research @ MIT CSAIL & Algoverse, Prev. Full-Stack Dev Intern @ Daylily AI',
     type: 'website',
     locale: 'en_CA',
   },
