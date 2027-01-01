@@ -3,20 +3,18 @@ import { nav } from '@/lib/content'
 
 export function TopBar() {
   return (
-    <header className="editorial-topbar" aria-label="Site navigation">
-      <a className="editorial-topbar__name" href="#top">
-        Anika Singh
+    <header className="site-nav" aria-label="Site navigation">
+      <a className="site-nav__monogram" href="#top" aria-label="Anika Singh home">
+        AS
       </a>
-      <nav className="editorial-topbar__nav" aria-label="Sections">
+      <nav className="site-nav__links" aria-label="Sections">
         {nav.map((item) => (
           <a key={item.href} href={item.href}>
             {item.label}
           </a>
         ))}
       </nav>
-      <div className="editorial-topbar__clock">
-        <TorontoClock />
-      </div>
+      <TorontoClock />
     </header>
   )
 }

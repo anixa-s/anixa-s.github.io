@@ -4,7 +4,7 @@ export const profile = {
     'Grade 12 IB Student @ Glenforest Secondary School | AI/ML Researcher @ MIT CSAIL & Synthica | building BlazeAI | former Full-Stack Dev Intern @ Daylily AI',
   about:
     "I'm Anika, an aspiring computer scientist interested in the intersection of using AI for social impact. Outside of tech, I am an avid sports watcher and enjoy playing badminton at the regional level.",
-  location: 'Mississauga, Ontario, Canada',
+  location: 'Mississauga, Canada',
   timezone: 'America/Toronto',
   email: 'anikasingh715@gmail.com',
   resume: '/Anika-Singh-Resume.pdf',
@@ -20,7 +20,7 @@ export const nav = [
   { label: 'index', href: '#top' },
   { label: 'work', href: '#work' },
   { label: 'projects', href: '#projects' },
-  { label: 'writing', href: '#writing' },
+  { label: 'research', href: '#research' },
   { label: 'about', href: '#about' },
   { label: 'contact', href: '#contact' },
 ] as const
