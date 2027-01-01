@@ -42,7 +42,7 @@ input:focus-visible {
 }
 
 h1, h2, h3, .site-nav__monogram, .project-row__title,
-.experience-row__organization, .publication-row strong, .contact-section h2,
+.experience-row__organization, .publication-row strong,
 .display-title, .blaze-grid h2, .about-copy {
   font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
   font-weight: 700;
@@ -173,7 +173,7 @@ h1, h2, h3, .site-nav__monogram, .project-row__title,
 
 .hero-status {
   display: grid;
-  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  grid-template-columns: minmax(12rem, 0.72fr) minmax(0, 1.28fr);
   gap: 1.25rem;
   align-items: center;
   margin-top: 2.75rem;
@@ -207,13 +207,13 @@ h1, h2, h3, .site-nav__monogram, .project-row__title,
 
 .player {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 0.65rem 0.8rem;
   min-width: 0;
   align-items: center;
 }
 
-.player__identity { display: flex; align-items: center; gap: 0.55rem; }
+.player__identity { display: flex; grid-column: 1 / -1; align-items: center; gap: 0.55rem; }
 
 .player__label {
   color: var(--muted);
@@ -237,7 +237,7 @@ h1, h2, h3, .site-nav__monogram, .project-row__title,
 .player:focus-within .player__signal i,
 .player:hover .player__signal i { animation: equalize 800ms ease-in-out infinite alternate; }
 
-.player__track { display: flex; min-width: 0; align-items: center; gap: 0.65rem; }
+.player__track { display: flex; grid-column: 1; min-width: 0; align-items: center; gap: 0.65rem; }
 
 .player__track img {
   width: 52px;
@@ -406,13 +406,10 @@ h1, h2, h3, .site-nav__monogram, .project-row__title,
 .project-row__detail p { margin: 0; color: var(--muted); font-size: 0.85rem; }
 .project-row__detail a { align-self: end; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 0.61rem; text-transform: uppercase; }
 
-.about-copy { margin: 1.5rem 0 0; font-size: clamp(1.8rem, 5vw, 3.2rem); line-height: 1.08; }
+.about-copy { max-width: 34rem; margin: 1.5rem 0 0; font-size: clamp(1.5rem, 3.5vw, 2.35rem); line-height: 1.18; }
 .skills-list { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.5rem; }
 
-.contact-section { padding-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--ink); }
-.contact-section h2 { max-width: 15ch; margin: 1rem 0 1.4rem; font-size: clamp(2.5rem, 7vw, 5rem); line-height: 0.98; }
-.contact-email { border-bottom: 1px solid var(--accent); color: var(--accent); font-size: 0.72rem; }
-.contact-email:hover { border-color: var(--ink); color: var(--ink); }
+.blaze-logo { display: block; width: 11rem; height: auto; margin-bottom: 1rem; }
 
 .site-footer {
   display: flex;
@@ -436,8 +433,7 @@ h1, h2, h3, .site-nav__monogram, .project-row__title,
   .intro-section { padding-top: 4rem; }
   .display-title { font-size: clamp(3.2rem, 16vw, 5.2rem); }
   .hero-status { grid-template-columns: 1fr; gap: 1.25rem; }
-  .player { grid-template-columns: auto minmax(0, 1fr); }
-  .player__identity { grid-column: 1 / -1; }
+  .player { grid-template-columns: minmax(0, 1fr) auto; }
   .player__controls { justify-content: end; }
   .player__progress-row { grid-column: 1 / -1; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 0.25rem; }

@@ -12,7 +12,6 @@ export const profile = {
     github: 'https://github.com/anixa-s',
     linkedin: 'https://www.linkedin.com/in/anikaasingh/',
     substack: 'https://substack.com/@anixaas',
-    contact: '#contact',
   },
 } as const
 
@@ -22,7 +21,6 @@ export const nav = [
   { label: 'projects', href: '#projects' },
   { label: 'research', href: '#research' },
   { label: 'about', href: '#about' },
-  { label: 'contact', href: '#contact' },
 ] as const
 
 export const experience = [

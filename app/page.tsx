@@ -58,6 +58,7 @@ export default function Page() {
             </div>
             <div className="blaze-grid">
               <div>
+                <img className="blaze-logo" src="/blazeai-mark.svg" alt="BlazeAI" width="176" height="44" />
                 <h2 id="blaze-title">{blazeAI.title}</h2>
                 <p className="blaze-lede">{blazeAI.description}</p>
                 <div className="tag-row" aria-label="BlazeAI topics">
@@ -144,14 +145,6 @@ export default function Page() {
                 <span key={skill}>{skill}</span>
               ))}
             </div>
-          </section>
-
-          <section className="contact-section" id="contact" aria-labelledby="contact-title">
-            <SectionLabel id="contact-title">Contact</SectionLabel>
-            <h2>Have a thoughtful problem to work on?</h2>
-            <a className="contact-email" href={`mailto:${profile.email}`}>
-              {profile.email} <span aria-hidden>↗</span>
-            </a>
           </section>
 
           <footer className="site-footer">

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Editorial album art</title>
+  <desc id="desc">Burnt orange field with a charcoal orbit and paper-colored dot.</desc>
+  <rect width="320" height="320" fill="#E14D2A"/>
+  <circle cx="170" cy="160" r="88" fill="none" stroke="#141414" stroke-width="2"/>
+  <circle cx="170" cy="160" r="44" fill="none" stroke="#141414" stroke-width="14"/>
+  <circle cx="170" cy="160" r="12" fill="#F7F5F0"/>
+  <path d="M34 245C90 208 123 254 182 220S253 190 286 226" fill="none" stroke="#F7F5F0" stroke-width="2"/>
+  <path d="M34 76C92 110 122 63 181 97S251 131 286 92" fill="none" stroke="#F7F5F0" stroke-width="2"/>
+</svg>

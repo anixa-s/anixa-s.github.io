@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 44" role="img" aria-labelledby="title desc">
+  <title id="title">BlazeAI</title>
+  <desc id="desc">BlazeAI wordmark with a small flame and satellite dot.</desc>
+  <g fill="none" stroke="#E14D2A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 34c-7-4-9-11-5-17 2-3 5-5 8-7-1 5 2 7 5 9 4 3 5 8 2 12-2 3-6 4-10 3Z"/>
+    <path d="M16 28c2-2 3-5 2-8 4 3 6 6 4 10"/>
+    <circle cx="31" cy="9" r="2.5" fill="#141414" stroke="none"/>
+    <path d="M33 10l8 6"/>
+  </g>
+  <text x="52" y="29" fill="#141414" font-family="Space Grotesk, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-1">BlazeAI</text>
+</svg>

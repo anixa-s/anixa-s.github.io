@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Anika Singh' }],
   openGraph: {
-    title: 'Anika Singh — Resarcher, Builder, and Student',
+    title: 'Anika Singh — AI/ML Researcher & Builder',
     description:
-      'Grade 12 IB student, FDE Intern @ AF, ML researcher at MIT CSAIL, and Prev. Full-Stack Developer Intern at Daylily AI.',
+      'Grade 12 IB student, AI/ML researcher at MIT CSAIL and Synthica, and former full-stack developer intern at Daylily AI.',
     type: 'website',
     locale: 'en_CA',
   },
