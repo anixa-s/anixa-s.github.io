@@ -1,92 +1,78 @@
 export const profile = {
   name: 'Anika Singh',
-  role: 'ML researcher · educator',
+  shortBio:
+    'Grade 12 IB Student @ Glenforest Secondary School | AI/ML Researcher @ MIT CSAIL & Synthica | building BlazeAI | former Full-Stack Dev Intern @ Daylily AI',
+  about:
+    "I'm Anika, an aspiring computer scientist interested in the intersection of using AI for social impact. Outside of tech, I am an avid sports watcher and enjoy playing badminton at the regional level.",
   location: 'Mississauga, Ontario, Canada',
   timezone: 'America/Toronto',
   email: 'anikasingh715@gmail.com',
+  resume: '/Anika-Singh-Resume.pdf',
   links: {
     github: 'https://github.com/anixa-s',
-    linkedin: 'https://www.linkedin.com/in/anikasingha/',
+    linkedin: 'https://www.linkedin.com/in/anikaasingh/',
+    substack: 'https://substack.com/@anixaas',
+    contact: '#contact',
   },
 } as const
 
 export const nav = [
   { label: 'index', href: '#top' },
   { label: 'work', href: '#work' },
+  { label: 'projects', href: '#projects' },
   { label: 'writing', href: '#writing' },
-  { label: 'ethos', href: '#ethos' },
+  { label: 'about', href: '#about' },
   { label: 'contact', href: '#contact' },
 ] as const
 
-export type Accent = 'cobalt' | 'coral' | 'violet' | 'lime' | 'amber' | 'ink'
-
-export const accentVar: Record<Accent, string> = {
-  cobalt: 'var(--cobalt)', coral: 'var(--coral)', violet: 'var(--violet)',
-  lime: 'var(--lime)', amber: 'var(--amber)', ink: 'var(--foreground)',
-}
-
-export const tintVar: Record<Accent, string> = {
-  cobalt: 'var(--cobalt-tint)', coral: 'var(--coral-tint)', violet: 'var(--violet-tint)',
-  lime: 'var(--lime-tint)', amber: 'var(--amber-tint)', ink: 'var(--secondary)',
-}
-
-export type Token = { text: string; accent?: Accent }
-
-export const headline: Token[] = [
-  { text: 'Researching ' },
-  { text: 'machine learning', accent: 'cobalt' },
-  { text: ' for systems that can ' },
-  { text: 'keep learning', accent: 'coral' },
-  { text: '.' },
+export const experience = [
+  { organization: 'MIT CSAIL', role: 'AI/ML Researcher', period: 'current' },
+  { organization: 'Synthica', role: 'AI/ML Researcher', period: 'current' },
+  { organization: 'Daylily AI', role: 'Full-Stack Developer Intern', period: 'former' },
+  { organization: 'Algoverse', role: 'AI/ML Researcher', period: 'June 2025' },
+  { organization: 'Crackd', role: 'Intern', period: 'June 2025' },
+  { organization: 'Dyne Research', role: 'STEM Researcher', period: 'May 2025' },
 ]
 
-export const introPara =
-  'I am Anika Singh, an Ontario-based machine-learning researcher and educator. My work explores ML optimization, continual learning, and AI for climate.'
+export const skills = ['Python', 'Machine Learning', 'Data Analysis', 'SQL', 'R', 'HTML/CSS/JS']
 
-export const highlights: { tokens: Token[]; accent: Accent }[] = [
-  { accent: 'cobalt', tokens: [{ text: 'Researching ' }, { text: 'ML optimization', accent: 'cobalt' }, { text: ' and reliable learning systems.' }] },
-  { accent: 'violet', tokens: [{ text: 'Published on ' }, { text: 'continual learning', accent: 'violet' }, { text: ' and mitigating catastrophic forgetting.' }] },
-  { accent: 'lime', tokens: [{ text: 'Exploring ' }, { text: 'AI x climate', accent: 'lime' }, { text: ' alongside core ML research.' }] },
-  { accent: 'coral', tokens: [{ text: 'Teaching ' }, { text: 'math and STEM', accent: 'coral' }, { text: ' while continuing to learn in public.' }] },
-  { accent: 'amber', tokens: [{ text: 'Sharing ' }, { text: 'reproducible research code', accent: 'amber' }, { text: ' through GitHub.' }] },
-]
-
-export type TabKey = 'everything' | 'projects' | 'research' | 'communities'
-
-export const tabs: { key: TabKey; label: string }[] = [
-  { key: 'everything', label: 'Everything' },
-  { key: 'research', label: 'Research' },
-]
-
-export type Card = {
-  title: string; tag: string; category: Exclude<TabKey, 'everything'>; year: string
-  summary: string; image: string; accent: Accent; href: string
+export const blazeAI = {
+  title: 'BlazeAI',
+  description:
+    'BlazeAI combines satellite imagery and AI models to forecast wildfire risk early, so communities can act before fires spread.',
+  href: 'https://blazeai.framer.website',
 }
 
-export const cards: Card[] = [
+export const framerProjectSlots = [
   {
-    title: 'Selective Forgetting-Aware Optimization', tag: 'research code', category: 'research', year: '2025',
-    summary: 'Open-source implementation accompanying research on mitigating catastrophic forgetting in continual learning.',
-    image: '/placeholder.svg', accent: 'violet', href: 'https://github.com/anixa-s/sfao',
+    title: 'Selective Forgetting-Aware Optimization',
+    label: 'GitHub · sfao',
+    year: '2025',
+    description:
+      'A continual learning method that regulates gradient directions through selective projection and per-layer gating to mitigate catastrophic forgetting while preserving adaptability.',
+    href: 'https://github.com/anixa-s/sfao',
   },
-]
-
-export const publications = [
   {
-    title: 'Mitigating Forgetting in Continual Learning with Selective Gradient Projection',
-    venue: 'ACL Anthology', year: '2025', accent: 'violet' as Accent,
+    title: 'BlazeAI wildfire risk simulation',
+    label: 'GitHub · blazeai_mvp',
+    year: '2025',
+    description:
+      'An AI-powered wildfire risk and damage simulation for Canadian communities, built as the second phase of the Dyne project.',
+    href: 'https://github.com/anixa-s/blazeai_mvp',
   },
-]
+  {
+    title: 'RAG Model for Efficient PDF Information Retrieval',
+    label: 'GitHub · rag_model',
+    year: '2024',
+    description:
+      'A retrieval-augmented generation tool that helps IB students and educators ask natural-language questions over long PDFs and retrieve relevant answers quickly.',
+    href: 'https://github.com/anixa-s/rag_model',
+  },
+] as const
 
-export const ethos = [
-  { no: '01', title: 'Research with rigor', body: 'I care about clear questions, careful experiments, and results that other people can build on.', accent: 'cobalt' as Accent },
-  { no: '02', title: 'Learning is shared', body: 'Teaching and research reinforce each other. Explaining an idea clearly is part of understanding it well.', accent: 'coral' as Accent },
-  { no: '03', title: 'Build in the open', body: 'Open code makes research more useful, more reproducible, and easier for the next person to extend.', accent: 'amber' as Accent },
-]
-
-export const reading = [
-  { title: 'The Bitter Lesson', by: 'Rich Sutton', kind: 'essay' },
-  { title: 'The Timeless Way of Building', by: 'Christopher Alexander', kind: 'book' },
-  { title: 'Deep Learning with PyTorch', by: 'Stevens & Antiga', kind: 'book' },
-  { title: 'How to Do Great Work', by: 'Paul Graham', kind: 'essay' },
-]
+export const publication = {
+  title: 'Mitigating Forgetting in Continual Learning with Selective Gradient Projection',
+  venue: 'ACL Anthology',
+  year: '2025',
+  href: 'https://aclanthology.org/2025.ijcnlp-srw.25/',
+}

@@ -1,40 +1,28 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Geist, Space_Grotesk } from 'next/font/google'
 import './globals.css'
-
-const geistSans = Geist({
-  subsets: ['latin'],
-  variable: '--font-geist-sans',
-})
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ['latin'],
-  variable: '--font-space-grotesk',
-})
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://anikasingh.dev'),
-  title: 'Anika Singh — AI Researcher, Developer & Founder',
+  title: 'Anika Singh — AI/ML Researcher & Builder',
   description:
-    'Anika Singh is a high school AI researcher, software developer, and founder based in Toronto, Canada — building tools at the intersection of machine learning and human curiosity.',
+    'Anika Singh is a Grade 12 IB student, AI/ML researcher at MIT CSAIL and Synthica, and former full-stack developer intern at Daylily AI.',
   keywords: [
     'Anika Singh',
-    'AI researcher',
-    'software developer',
-    'founder',
-    'Toronto',
-    'machine learning',
+    'AI/ML researcher',
+    'MIT CSAIL',
+    'Synthica',
+    'BlazeAI',
+    'continual learning',
   ],
   authors: [{ name: 'Anika Singh' }],
   openGraph: {
-    title: 'Anika Singh — AI Researcher, Developer & Founder',
+    title: 'Anika Singh — AI/ML Researcher & Builder',
     description:
-      'High school AI researcher, software developer, and founder based in Toronto, Canada.',
+      'Grade 12 IB student, AI/ML researcher at MIT CSAIL and Synthica, and former full-stack developer intern at Daylily AI.',
     type: 'website',
     locale: 'en_CA',
   },
-  generator: 'v0.app',
 }
 
 export const viewport: Viewport = {
@@ -51,14 +39,12 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${spaceGrotesk.variable} bg-background`}
-    >
-      <body className="font-sans antialiased">
+    <html lang="en">
+      <body>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
 }
+
